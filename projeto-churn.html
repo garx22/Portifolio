@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório Técnico: Churn | Gabriel R. Xavier</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    Gabriel R. Xavier
+                </a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html#projects" class="active" style="display: flex; align-items: center; gap: 8px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    Voltar ao Portfólio
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                &copy; 2026 Gabriel R. Xavier
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="canvas-card">
+                <p class="subtitle">Análise de Risco e CRM</p>
+                <h1 class="title">Painel Executivo de Predição de Churn</h1>
+                <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0 2rem;">
+                
+                <div style="line-height: 1.8; color: var(--text-main); font-size: 1.05rem;">
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary);">1. O Desafio de Negócio</h2>
+                    <p>A taxa de evasão de clientes (Churn) era um buraco negro na receita da empresa. A equipe de atendimento só entrava em contato com os clientes quando o cancelamento já era inevitável. Faltava previsibilidade e um sistema capaz de levantar a bandeira vermelha <strong>antes</strong> do rompimento do contrato.</p>
+                    
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">2. Minha Linha de Raciocínio (Passo a Passo)</h2>
+                    <p>Eu percebi que a abordagem tradicional de apenas medir o Churn passado não traria o ROI esperado. Minha decisão foi agir ativamente: modelar o futuro. Decidi desenhar uma arquitetura preditiva utilizando a matriz comportamental RFM (Recência, Frequência, Valor Monetário) atrelada ao engajamento.</p>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-muted);">
+                        <li style="margin-bottom: 0.5rem;"><strong>Passo 1 (Engenharia de Dados em Python):</strong> Desenvolvi scripts em Python (Pandas) para o pipeline ETL, higienizando as bases brutas e estruturando um dataset extremamente limpo.</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Passo 2 (Lógica Matemática do RFM):</strong> Ainda no Python, calculei a Recência e a Frequência Média de Compra de cada cliente de forma individualizada. Assim, o próprio algoritmo define se o cliente está "Em Risco" ou "Perdido" baseado no comportamento histórico dele mesmo, sem hardcodes rígidos de calendário.</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Passo 3 (Visualização no Power BI):</strong> Importei o Data Frame final para o Power BI e apliquei técnicas de UI/UX para construir uma tela executiva onde a cor vermelha grita prioridade, orientando o time de atendimento a resgatar clientes de alto valor imediatamente.</li>
+                    </ul>
+
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">3. Resultado Final (Prova de Conceito)</h2>
+                    <p>O projeto culminou em um Painel de Comando Executivo totalmente funcional operando com dados simulados. Ele demonstra na prática como uma corporação pode inverter a sua operação: saindo do atendimento reativo para a <strong>Retenção Proativa</strong>. O painel entrega alertas automáticos sobre clientes em declínio de engajamento, servindo como uma planta-baixa analítica pronta para guiar campanhas de resgate financeiro em um ambiente corporativo real.</p>
+
+                    <!-- Dashboard Interativo do Power BI -->
+                    <div style="margin-top: 3rem; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.15); width: 100%;">
+                        <iframe title="churn" width="100%" height="600" src="https://app.powerbi.com/view?r=eyJrIjoiNzJkZDk1MDItY2Y2ZS00YjIwLWJjN2QtZDU4MDIwZjBhYjNjIiwidCI6ImE5OGI5MDAzLWIxMTktNGM0OS04NWJhLTRiZWQ2YmU0YjVmZiJ9" frameborder="0" allowFullScreen="true"></iframe>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

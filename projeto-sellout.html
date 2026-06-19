@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório Técnico: Sell-Out | Gabriel R. Xavier</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    Gabriel R. Xavier
+                </a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html#projects" class="active" style="display: flex; align-items: center; gap: 8px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    Voltar ao Portfólio
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                &copy; 2026 Gabriel R. Xavier
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="canvas-card">
+                <p class="subtitle">Estratégia B2B e Algoritmos</p>
+                <h1 class="title">Análise de Sell-Out e Recomendação Cross-Sell</h1>
+                <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0 2rem;">
+                
+                <div style="line-height: 1.8; color: var(--text-main); font-size: 1.05rem;">
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary);">1. O Desafio de Negócio</h2>
+                    <p>No canal de distribuição B2B, a empresa operava de maneira puramente reativa. O grande volume de dados transacionais não estava se traduzindo em novas vendas. Muito faturamento estava sendo perdido simplesmente pela incapacidade de identificar automaticamente <strong>quais produtos complementares faltavam na carteira de distribuidores ativos</strong>.</p>
+                    
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">2. Minha Linha de Raciocínio (Passo a Passo)</h2>
+                    <p>Eu sabia que construir uma tabela infinita no Power BI não resolveria a dor do time comercial. Meu objetivo era atacar o problema matematicamente na camada de dados antes mesmo de chegar na visualização. Por isso, estruturei o projeto da seguinte forma:</p>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-muted);">
+                        <li style="margin-bottom: 0.5rem;"><strong>Passo 1 (Inteligência em Python):</strong> Arquiteturtei um pipeline para processar milhões de registros do histórico de vendas. Apliquei o algoritmo de Machine Learning <em>Apriori</em> para identificar regras de associação ocultas (ex: "Se o cliente compra A e B, a probabilidade dele precisar de C é de 85%").</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Passo 2 (Engenharia e Performance):</strong> Exportei essas regras matemáticas geradas pelo Python em formato estruturado (<em>Star Schema</em>), conectando diretamente ao Power BI. Isso evitou cálculos pesados em DAX e garantiu transições de tela instantâneas na engine VertiPaq.</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Passo 3 (Experiência do Usuário):</strong> No Power BI, usei storytelling com dados para desenhar uma tela onde o vendedor bate o olho e já sabe para quem ligar, sem precisar cruzar filtros complexos.</li>
+                    </ul>
+
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">3. Resultado Final (Prova de Conceito)</h2>
+                    <p>O resultado é um modelo simulado de alta fidelidade pronto para ser acoplado a qualquer ecossistema corporativo. O dashboard prova como é possível erradicar o uso de relatórios estáticos e achismos, entregando uma interface onde, com dois cliques, a equipe comercial saberia exatamente o que ofertar e para qual distribuidor, destravando imediatamente a receita oculta do portfólio.</p>
+
+                    <!-- Dashboard Interativo do Power BI -->
+                    <div style="margin-top: 3rem; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.15); width: 100%;">
+                        <iframe title="Sell Out" width="100%" height="600" src="https://app.powerbi.com/view?r=eyJrIjoiMzU3ZjlkOTItNzU4My00N2VlLTg4NWEtOGFkMjJmNmFiZjg2IiwidCI6ImE5OGI5MDAzLWIxMTktNGM0OS04NWJhLTRiZWQ2YmU0YjVmZiJ9" frameborder="0" allowFullScreen="true"></iframe>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

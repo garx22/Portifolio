@@ -1,0 +1,15 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1280" height="720" fill="#0f172a"/>
+    
+    <!-- Logo placeholder or icon -->
+    <g transform="translate(600, 180)">
+        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="3.27 6.96 12 12.01 20.73 6.96" fill="none" stroke="#38bdf8" stroke-width="2"/>
+        <line x1="12" y1="22.08" x2="12" y2="12" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    </g>
+
+    <text x="640" y="320" font-family="Inter, sans-serif" font-size="36" font-weight="300" letter-spacing="2" fill="#ffffff" text-anchor="middle">MOTOR DE RECOMENDAÇÃO B2B</text>
+    <text x="640" y="370" font-family="Inter, sans-serif" font-size="24" font-weight="400" fill="#94a3b8" text-anchor="middle">Simulador de Gaps de Sell-Out</text>
+    
+    <!-- Area vazia para o botao HTML no Power BI -->
+</svg>

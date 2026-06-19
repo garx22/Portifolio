@@ -1,0 +1,116 @@
+/* =========================================
+   VARIABLES & DESIGN SYSTEM (PBI Dashboard)
+   ========================================= */
+   :root {
+    /* Microsoft Fluent UI Palette */
+    --bg-main: #f3f2f1; /* PBI Canvas Background */
+    --bg-card: #ffffff;
+    --text-main: #252423;
+    --text-muted: #605e5c;
+    
+    /* PBI Brand Colors */
+    --primary: #118DFF;
+    --primary-hover: #0078D4;
+    --accent-yellow: #F2C811;
+    
+    /* Borders & Shadows */
+    --border-color: #edebe9;
+    --shadow-sm: 0 1.6px 3.6px 0 rgba(0,0,0,0.132), 0 0.3px 0.9px 0 rgba(0,0,0,0.108);
+    
+    /* Typography */
+    --font-ui: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', Consolas, monospace;
+    
+    --transition: all 0.2s ease;
+}
+
+/* =========================================
+   RESET & BASE STYLES
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-ui);
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+    font-size: 14px; /* Default PBI size */
+    overflow: hidden; /* Handled by dashboard layout */
+}
+
+/* =========================================
+   TYPOGRAPHY
+   ========================================= */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text-main);
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary);
+    display: inline-block;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+    text-align: justify;
+}
+
+/* =========================================
+   UTILITIES
+   ========================================= */
+.text-center { text-align: center; }
+.mt-4 { margin-top: 1.5rem; }
+
+.section-header {
+    margin-bottom: 2rem;
+}
+
+.section-header p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+}
+
+/* Animations */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
