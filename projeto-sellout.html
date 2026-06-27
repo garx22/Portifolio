@@ -35,19 +35,17 @@
                 <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0 2rem;">
                 
                 <div style="line-height: 1.8; color: var(--text-main); font-size: 1.05rem;">
-                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary);">1. O Desafio de Negócio</h2>
-                    <p>No canal de distribuição B2B, a empresa operava de maneira puramente reativa. O grande volume de dados transacionais não estava se traduzindo em novas vendas. Muito faturamento estava sendo perdido simplesmente pela incapacidade de identificar automaticamente <strong>quais produtos complementares faltavam na carteira de distribuidores ativos</strong>.</p>
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary);">1. A Dor B2B (Dinheiro na Mesa)</h2>
+                    <p>A empresa operava de maneira cega e puramente reativa no canal de distribuição. Apesar do gigantesco volume de dados transacionais, a diretoria comercial perdia milhares de reais em faturamento por uma falha crítica de visão: a equipe não sabia identificar proativamente quais produtos complementares estavam faltando na carteira de cada distribuidor ativo.</p>
                     
-                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">2. Minha Linha de Raciocínio (Passo a Passo)</h2>
-                    <p>Eu sabia que construir uma tabela infinita no Power BI não resolveria a dor do time comercial. Meu objetivo era atacar o problema matematicamente na camada de dados antes mesmo de chegar na visualização. Por isso, estruturei o projeto da seguinte forma:</p>
-                    <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-muted);">
-                        <li style="margin-bottom: 0.5rem;"><strong>Passo 1 (Inteligência em Python):</strong> Arquiteturtei um pipeline para processar milhões de registros do histórico de vendas. Apliquei o algoritmo de Machine Learning <em>Apriori</em> para identificar regras de associação ocultas (ex: "Se o cliente compra A e B, a probabilidade dele precisar de C é de 85%").</li>
-                        <li style="margin-bottom: 0.5rem;"><strong>Passo 2 (Engenharia e Performance):</strong> Exportei essas regras matemáticas geradas pelo Python em formato estruturado (<em>Star Schema</em>), conectando diretamente ao Power BI. Isso evitou cálculos pesados em DAX e garantiu transições de tela instantâneas na engine VertiPaq.</li>
-                        <li style="margin-bottom: 0.5rem;"><strong>Passo 3 (Experiência do Usuário):</strong> No Power BI, usei storytelling com dados para desenhar uma tela onde o vendedor bate o olho e já sabe para quem ligar, sem precisar cruzar filtros complexos.</li>
-                    </ul>
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">2. A Solução Estratégica (Recomendação Ativa)</h2>
+                    <p>Abandonei a ideia de construir "tabelões infinitos" que os executivos não têm tempo para ler. A minha solução foi desenhar uma máquina analítica de recomendação (Cross-Sell). O painel mastiga a inteligência complexa e entrega na mão da equipe de vendas uma diretriz acionável: <strong>"Ligue para o distribuidor X e oferte os produtos da categoria Y, pois ele já compra o produto A."</strong></p>
 
-                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">3. Resultado Final (Prova de Conceito)</h2>
-                    <p>O resultado é um modelo simulado de alta fidelidade pronto para ser acoplado a qualquer ecossistema corporativo. O dashboard prova como é possível erradicar o uso de relatórios estáticos e achismos, entregando uma interface onde, com dois cliques, a equipe comercial saberia exatamente o que ofertar e para qual distribuidor, destravando imediatamente a receita oculta do portfólio.</p>
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--primary); margin-top: 2.5rem;">3. Foco no Usuário Final (Adotar para Lucrar)</h2>
+                    <p>Vendedores não querem aprender a usar softwares de dados; eles querem bater metas. Desenhei toda a interface de BI espelhando a jornada diária do time comercial. Ao simplificar a descoberta de oportunidades para apenas 2 cliques limpos, garantimos a adoção em massa da ferramenta na ponta da operação e a imediata conversão do insight em faturamento real.</p>
+
+                    <h2 style="font-size: 1.2rem; border-bottom: none; color: var(--text-muted); margin-top: 2.5rem;">4. A Tecnologia (A Engrenagem Matemática)</h2>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">A complexidade técnica fica totalmente camuflada do usuário final. Por trás das cortinas, orquestrei um pipeline em <strong>Python</strong> aplicando o algoritmo de <i>Machine Learning Apriori</i> (Market Basket Analysis) para desvendar as regras de associação ocultas nas compras. Esses dados são pré-calculados e injetados de forma leve no <strong>Power BI</strong>, que atua exclusivamente como a camada responsiva e elegante de apresentação (UI/UX).</p>
 
                     <!-- Dashboard Interativo do Power BI -->
                     <div style="margin-top: 3rem; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.15); width: 100%;">
